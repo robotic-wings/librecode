@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="brand.title">LibreCode</title>
+  <!-- CodeMirror 5 base css must load BEFORE style.css: the dark recolor uses
+       the same selector specificity, so the later sheet has to be ours -->
+  <link rel="stylesheet" href="/vendor/cm/lib/codemirror.css?v=5.65.21">
+  <link rel="stylesheet" href="style.css?v=20261219n">
+</head>
+<body>
+  <div id="app">
+    <aside id="side">
+      <div class="brand">
+        <span class="brand-text"><span class="brand-name" data-i18n="brand.name">LibreCode</span><span class="sub">0.1.0</span></span>
+        <select id="langSel" data-i18n-title="lang.title" aria-label="language"></select>
+      </div>
+      <nav id="nav">
+        <button data-view="sessions" class="active" data-i18n="nav.sessions">Sessions</button>
+        <button data-view="personas" data-i18n="nav.personas">Personas</button>
+        <button data-view="templates" data-i18n="nav.templates">Templates</button>
+        <button data-view="mcp" data-i18n="nav.mcp">MCP</button>
+        <button data-view="alarms" data-i18n="nav.alarms">Alarms</button>
+        <button data-view="settings" data-i18n="nav.settings">Settings</button>
+      </nav>
+      <div id="sessionList"></div>
+      <div id="sideFooter">
+        <span id="wsDot" class="dot off" data-i18n-title="ws.title" title="websocket"></span>
+        <span id="execHint"></span>
+      </div>
+    </aside>
+    <main id="main"></main>
+  </div>
+  <div id="modalBack" hidden><div id="modal"></div></div>
+  <div id="toast" hidden></div>
+  <script src="/vendor/marked.umd.js"></script>
+  <script src="/vendor/purify.min.js"></script>
+  <script src="/vendor/highlight.min.js"></script>
+  <script src="i18n.js?v=20261202"></script>
+  <script src="lib/argsform.js?v=20261215"></script>
+  <script src="lib/jsonfmt.js?v=20261215"></script>
+  <script src="lib/filediff.js?v=20261216"></script>
+  <!-- CodeMirror 5 core + the modes the shoes file editor maps by extension.
+       htmlmixed needs xml+javascript+css loaded first; markdown picks up
+       htmlmixed when present. application/json is a MIME javascript.js registers. -->
+  <script src="/vendor/cm/lib/codemirror.js?v=5.65.21"></script>
+  <script src="/vendor/cm/mode/xml/xml.js?v=5.65.21"></script>
+  <script src="/vendor/cm/mode/javascript/javascript.js?v=5.65.21"></script>
+  <script src="/vendor/cm/mode/css/css.js?v=5.65.21"></script>
+  <script src="/vendor/cm/mode/htmlmixed/htmlmixed.js?v=5.65.21"></script>
+  <script src="/vendor/cm/mode/markdown/markdown.js?v=5.65.21"></script>
+  <script src="/vendor/cm/mode/python/python.js?v=5.65.21"></script>
+  <script src="/vendor/cm/mode/shell/shell.js?v=5.65.21"></script>
+  <script src="/vendor/cm/mode/yaml/yaml.js?v=5.65.21"></script>
+  <script src="app.js?v=20261219n"></script>
+</body>
+</html>

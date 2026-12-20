@@ -1,0 +1,26 @@
+{
+  "name": "librecode",
+  "version": "0.1.0",
+  "description": "Local web coding harness: open models, fully editable transcripts, no permission gates, Unix-account sandboxing",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@highlightjs/cdn-assets": "^11.13.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "codemirror": "^5.65.21",
+    "croner": "^11.2.0",
+    "diff": "^9.0.0",
+    "dompurify": "^3.5.0",
+    "express": "^4.19.2",
+    "marked": "^18.4.0",
+    "tinfoil": "^1.4.0",
+    "ws": "^8.18.0"
+  }
+}

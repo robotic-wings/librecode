@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# secrets & local config
+config.json
+.env
+.env.*
+
+# runtime data (sessions / personas / templates contain keys & user data)
+data/
+
+# agent working data (case files, user analysis)
+workspace/
+
+# logs
+logs/
+*.log
+
+# os junk
+.DS_Store
